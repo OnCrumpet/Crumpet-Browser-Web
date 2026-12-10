@@ -1,6 +1,6 @@
 # Longboard-Web
 
-The website for [Longboard](https://github.com/AndrewGBest/Longboard), a web
+The website for [Longboard](https://github.com/OnCrumpet/Crumpet-Browser), a web
 browser for the TV.
 
 Part of [Crumpet](https://github.com/OnCrumpet): Longboard is becoming Crumpet Browser,

@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  var REPO = 'AndrewGBest/Longboard';
+  var REPO = 'OnCrumpet/Crumpet-Browser';
   var RELEASE_FEED = 'https://api.github.com/repos/' + REPO + '/releases/latest';
   var RELEASE_PAGE = 'https://github.com/' + REPO + '/releases/latest';
   var LATEST_FILE = RELEASE_PAGE + '/download/';
