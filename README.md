@@ -3,6 +3,9 @@
 The website for [Longboard](https://github.com/AndrewGBest/Longboard), a web
 browser for the TV.
 
+Part of [Crumpet](https://github.com/OnCrumpet): Longboard is becoming Crumpet Browser,
+and this repository moved here from `AndrewGBest/Longboard-Web`.
+
 Plain files, no build step, nothing loaded from anywhere else:
 
 | File | What |
