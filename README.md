@@ -3,8 +3,13 @@
 The website for [Crumpet Browser](https://github.com/OnCrumpet/Crumpet-Browser), a web
 browser for the TV.
 
-Part of [Crumpet](https://github.com/OnCrumpet): Crumpet Browser is becoming Crumpet Browser,
-and this repository moved here from `AndrewGBest/Longboard-Web`.
+Part of [Crumpet](https://github.com/OnCrumpet). Crumpet Browser was called Longboard until
+0.4.0, and this repository moved here from `AndrewGBest/Longboard-Web`.
+
+**Not what is served.** The website people see is the `site/` folder of
+[Crumpet-Browser](https://github.com/OnCrumpet/Crumpet-Browser/tree/main/site), published
+from there. This repository is an earlier copy of it, with no `main` branch and nothing
+published from it; it is kept until its owner archives it.
 
 Plain files, no build step, nothing loaded from anywhere else:
 
