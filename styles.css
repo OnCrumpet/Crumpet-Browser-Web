@@ -1,5 +1,5 @@
-/* Longboard's site. The colours are the ones the browser's own screens use
-   (src/chrome/chrome.html in the Longboard repository) plus the deck's orange
+/* Crumpet Browser's site. The colours are the ones the browser's own screens use
+   (src/chrome/chrome.html in the Crumpet Browser repository) plus the deck's orange
    from the icon. System fonts only: nothing is loaded from anywhere else. */
 
 :root {
@@ -128,7 +128,7 @@ h1 { margin-top: 12px; font-size: clamp(2.375rem, 5vw, 3.875rem); font-weight: 7
 .mono { position: absolute; top: 2cqh; left: 2cqh; width: 6.4cqh; height: 6.4cqh; border-radius: 1.4cqh; background: var(--m); color: #fff; font-weight: 700; font-size: 3.4cqh; line-height: 6.4cqh; text-align: center; }
 .mark { position: absolute; top: 2cqh; right: 2cqh; display: flex; align-items: center; line-height: 1; padding: .9cqh 1.4cqh; border-radius: 10cqh; background: rgba(95, 214, 196, .16); color: var(--accent); font-size: 2cqh; font-weight: 600; }
 
-/* The highlight on Longboard's own screens: the selected thing turns white. */
+/* The highlight on Crumpet Browser's own screens: the selected thing turns white. */
 .view:not(.site) [data-focus], .panel [data-t][data-focus] { background: var(--focus); color: var(--focus-ink); }
 .tile[data-focus] { transform: scale(1.045); }
 .tile[data-focus] small, .field[data-focus] { color: #3b4452; }

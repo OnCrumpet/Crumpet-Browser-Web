@@ -1,9 +1,9 @@
-# Longboard-Web
+# Crumpet-Browser-Web
 
-The website for [Longboard](https://github.com/OnCrumpet/Crumpet-Browser), a web
+The website for [Crumpet Browser](https://github.com/OnCrumpet/Crumpet-Browser), a web
 browser for the TV.
 
-Part of [Crumpet](https://github.com/OnCrumpet): Longboard is becoming Crumpet Browser,
+Part of [Crumpet](https://github.com/OnCrumpet): Crumpet Browser is becoming Crumpet Browser,
 and this repository moved here from `AndrewGBest/Longboard-Web`.
 
 Plain files, no build step, nothing loaded from anywhere else:
@@ -13,11 +13,11 @@ Plain files, no build step, nothing loaded from anywhere else:
 | `index.html` | The page |
 | `styles.css` | How it looks |
 | `main.js` | The download picker and the demonstration TV |
-| `assets/icon.svg` | Longboard's icon, copied from the Longboard repository |
+| `assets/icon.svg` | Crumpet Browser's icon, copied from the Crumpet Browser repository |
 
 ## Downloads
 
-The download buttons point at Longboard's latest GitHub release. As written
+The download buttons point at Crumpet Browser's latest GitHub release. As written
 in the HTML they use GitHub's `releases/latest/download/<file>` addresses for
 the two AppImages, so they work with scripts turned off. With scripts on,
 `main.js` asks GitHub's public API for the latest release once and fills in

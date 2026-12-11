@@ -1,6 +1,6 @@
-// Longboard's site: the download picker and the demonstration TV.
+// Crumpet Browser's site: the download picker and the demonstration TV.
 // No dependencies. The one request this makes is to GitHub's public API,
-// for the latest release of Longboard.
+// for the latest release of Crumpet Browser.
 (function () {
   'use strict';
 
@@ -14,13 +14,13 @@
   // ------------------------------------------------------------------
 
   // The names a release's files carry for each kind of processor. The
-  // AppImage names are the ones Longboard's own updater looks for
+  // AppImage names are the ones Crumpet Browser's own updater looks for
   // (src/shared/update.ts), so those two have addresses that work before the
   // release has been read. The other packages are found in the release by
   // their ending and the processor's name.
   var ARCHES = {
-    x64: { label: 'Intel/AMD', long: 'Intel and AMD PCs', words: /(x86[_-]64|x64|amd64)/i, appimage: 'Longboard-x86_64.AppImage' },
-    arm64: { label: 'ARM', long: 'ARM computers', words: /(arm64|aarch64)/i, appimage: 'Longboard-arm64.AppImage' },
+    x64: { label: 'Intel/AMD', long: 'Intel and AMD PCs', words: /(x86[_-]64|x64|amd64)/i, appimage: 'Crumpet-Browser-x86_64.AppImage' },
+    arm64: { label: 'ARM', long: 'ARM computers', words: /(arm64|aarch64)/i, appimage: 'Crumpet-Browser-arm64.AppImage' },
   };
   var FORMATS = {
     appimage: { label: 'AppImage', ending: /\.AppImage$/i, how: function (f) { return 'chmod +x ' + f + '\n./' + f; } },
@@ -120,7 +120,7 @@
     var direct = os === 'linux' && state.archKnown && top;
     if (hero) {
       hero.href = direct ? top.url : '#download';
-      $('hero-download-label').textContent = direct ? 'Download for Linux' : 'Get Longboard';
+      $('hero-download-label').textContent = direct ? 'Download for Linux' : 'Get Crumpet Browser';
       var bits = direct ? [version ? 'Version ' + version : 'Latest version', 'for ' + arch.long] : [os === 'linux' ? 'Choose the version for your computer' : 'Choose the version for your TV computer'];
       if (direct && top.size) bits.push(megabytes(top.size));
       $('hero-download-sub').textContent = bits.join(' · ');
@@ -132,7 +132,7 @@
       if (os === 'linux') {
         note.textContent = 'An early version. No tracking.';
       } else if (OS_NAMES[os]) {
-        note.textContent = 'You are on ' + OS_NAMES[os] + '. Longboard runs on a Linux computer connected to your TV.';
+        note.textContent = 'You are on ' + OS_NAMES[os] + '. Crumpet Browser runs on a Linux computer connected to your TV.';
       }
     }
 
@@ -140,7 +140,7 @@
     var line = $('dl-detected');
     if (line) {
       var tail = ' You always get the latest version here.';
-      var where = 'Longboard runs on a Linux computer connected to your TV, such as a mini PC or a Raspberry Pi.';
+      var where = 'Crumpet Browser runs on a Linux computer connected to your TV, such as a mini PC or a Raspberry Pi.';
       if (os === 'linux' && state.archKnown) line.textContent = 'You are on Linux, so the version for this computer is already selected. Installing on a different one? Change it below.' + tail;
       else if (os === 'linux') line.textContent = 'You are on Linux. Choose the kind of computer you are installing on.' + tail;
       else if (os === 'android') line.textContent = 'You are on Android. ' + where + ' There is no Android TV version. Choose the computer you will install it on.' + tail;
@@ -219,7 +219,7 @@
   }
 
   // ------------------------------------------------------------------
-  // The demonstration TV: a small copy of how Longboard moves a highlight.
+  // The demonstration TV: a small copy of how Crumpet Browser moves a highlight.
   // ------------------------------------------------------------------
 
   function startDemo() {
@@ -297,7 +297,7 @@
         if (score < bestScore) { bestScore = score; best = el; }
       });
       if (best) { focus(best); return; }
-      // As in Longboard: on a website, Up at the top and then Up again brings the menu.
+      // As in Crumpet Browser: on a website, Up at the top and then Up again brings the menu.
       if (dir === 'up' && stack[stack.length - 1] === 'site') {
         if (upAtTop) { upAtTop = false; clearTimeout(toastTimer); toast.hidden = true; menu(); }
         else { upAtTop = true; say('Press Up again for the menu'); }
